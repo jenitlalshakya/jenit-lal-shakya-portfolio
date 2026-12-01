@@ -19,4 +19,13 @@ export const projects: Project[] = [
     liveUrl: "https://password-gen-tool.vercel.app",
     githubUrl: "https://github.com/jenitlalshakya/password-generator",
   },
+  {
+    id: "cipher-forge",
+    title: "CipherForge",
+    description: "A simple, fast, and secure password and secrets generator that creates strong random passwords and secrets directly in the browser with customizable length and character options—no data stored, no sign-up required, fully client-side.",
+    tags: ["Next.js", "TypeScript", "Tailwind"],
+    image: "/projects/cipher-forge.png",
+    liveUrl: "https://cipherforge-tools.vercel.app",
+    githubUrl: "https://github.com/jenitlalshakya/cipherforge",
+  },
 ];

@@ -87,6 +87,14 @@ export const ProjectCarousel = ({ projects }: ProjectCarouselProps) => {
   );
 
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  
+  useEffect(() => {
+    window.dispatchEvent(
+      new CustomEvent("projectpreview:change", {
+        detail: { isOpen: !!selectedProject },
+      })
+    );
+  }, [selectedProject]);
 
   const scrollSnaps = emblaApi ? emblaApi.scrollSnapList() : [];
 

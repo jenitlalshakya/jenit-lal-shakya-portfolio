@@ -30,7 +30,7 @@ const float = {
   }),
 };
 
-export default function NotFound() {
+const NotFound = () => {
   return (
     <main
       className="relative flex min-h-dvh min-h-screen items-center justify-center overflow-hidden"
@@ -127,4 +127,6 @@ export default function NotFound() {
       </Container>
     </main>
   );
-}
+};
+
+export default NotFound;

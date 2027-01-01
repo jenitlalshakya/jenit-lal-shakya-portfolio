@@ -3,9 +3,9 @@ import { SocialLinks } from "@/components/common/SocialLinks";
 import { Container } from "@/components/ui/Container";
 import { navLinks } from "@/data/navigation";
 import { siteConfig } from "@/data/site";
+import { CurrentYear } from "@/components/common/CurrentYear";
 
 export const Footer = () => {
-  const year = new Date().getFullYear();
 
   return (
     <footer className="border-t border-border bg-surface/50 py-12 md:py-16">
@@ -45,7 +45,7 @@ export const Footer = () => {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-border pt-8 text-center sm:flex-row sm:text-left">
           <p className="text-sm text-muted">
-            © {year} {siteConfig.name}. All rights reserved.
+            © <CurrentYear /> {siteConfig.name}. All rights reserved.
           </p>
           <p className="text-sm text-muted">
             Built with Next.js & Tailwind CSS

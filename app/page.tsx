@@ -11,6 +11,8 @@ import { Projects } from "@/components/sections/Projects";
 import { Skills } from "@/components/sections/Skills";
 // import { Testimonials } from "@/components/sections/Testimonials";
 
+export const dynamic = "force-dynamic";
+
 const HomePage = () => (
   <>
     <HashlessScroll />
